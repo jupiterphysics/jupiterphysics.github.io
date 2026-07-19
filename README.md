@@ -1,6 +1,6 @@
 # Jupiter Physics — Website
 
-Single-page website for **Jupiter Physics** coaching center (Er. Alok Kumar, Nasriganj), hosted free on GitHub Pages.
+Single-page website for **Jupiter Physics** coaching center (Er. Alok Ranjan, Nasriganj), hosted free on GitHub Pages.
 
 Live site: https://jupiterphysics.github.io/
 
@@ -19,7 +19,7 @@ Live site: https://jupiterphysics.github.io/
 | Batch timings / FAQ answers | The `<!-- COURSES -->` and `<!-- FAQ -->` sections |
 
 ## Replace the photo
-Overwrite `assets/alok-kumar.jpeg` with a new square photo (keep the same filename), then commit and push — the site updates in about a minute.
+Overwrite `assets/alok-ranjan.jpeg` with a new square photo (keep the same filename), then commit and push — the site updates in about a minute.
 
 ## Publish / update
 ```bash
