@@ -18,10 +18,8 @@ Live site: https://jupiterphysics.github.io/
 | Fees | The `fee-line` box in the `<!-- FEES + DEMO FORM -->` section |
 | Batch timings / FAQ answers | The `<!-- COURSES -->` and `<!-- FAQ -->` sections |
 
-## Replace the placeholder photo
-1. Put a square photo (e.g. 500×500 JPG) at `assets/alok-kumar.jpg`.
-2. In `index.html`, change `assets/alok-kumar.svg` to `assets/alok-kumar.jpg` (in the Faculty section).
-3. Commit and push — the site updates in about a minute.
+## Replace the photo
+Overwrite `assets/alok-kumar.jpeg` with a new square photo (keep the same filename), then commit and push — the site updates in about a minute.
 
 ## Publish / update
 ```bash
