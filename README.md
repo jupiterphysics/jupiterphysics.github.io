@@ -2,7 +2,7 @@
 
 Single-page website for **Jupiter Physics** coaching center (Er. Alok Kumar, Nasriganj), hosted free on GitHub Pages.
 
-Live site: `https://<your-github-username>.github.io/jupiter-physics/`
+Live site: https://jupiterphysics.github.io/
 
 ## How it works
 - Everything is in one file: `index.html` (HTML + CSS + JavaScript, no frameworks).
